@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.about {
+    width:100%;
+    max-width: 1120px;
+    min-height: 223.27px;
+    padding-bottom: 20px;
+}
+
+.about h2 {
+    border-radius: 22px;
+    border: 2px solid transparent;
+    background: linear-gradient(white, white) padding-box,
+                linear-gradient(45deg, #9572FF, #00A3FF, #37D1A1) border-box;
+    padding: 8px 8px;
+    display: inline-block;
+}
+
+.about p {
+    max-width: 722px;
+}
+
+.items {
+    display: flex;
+    width: 100%;
+    max-width: 1080px;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.items_left {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 537.28px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.items_right {
+    display: flex;
+    max-width: 492.81px;
+    min-width: 492.81px;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.box{
+    width: 492.81px;
+    height: 382px;
+    background: #d9d9d9;
+    flex-shrink: 0;
+    aspect-ratio: 492.81 / 382;
+}
+
+.items_left .item{
+    width: calc(50% - 10px);
+    max-width: 252.64px;
+    flex-shrink: 0;
+}
+
+/* モバイル対応 */
+@media screen and (max-width: 768px){
+    body {
+        padding: 0 10px;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .about {
+        padding: 0 0 12px 0;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .about h2 {
+        font-size: 18px;
+    }
+
+    .about p {
+        font-size: 14px;
+        line-height: 20px;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .items {
+        flex-direction: column;
+        gap: 24px;
+        padding: 0;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .items_left {
+        flex-direction: column;
+        max-width: 100%;
+        width: 100%;
+        gap: 16px;
+        order: 2;
+        padding: 0;
+    }
+
+    .items_left .item{
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .items_right {
+        max-width: 100%;
+        width: 100%;
+        min-width: 0;
+        justify-content: center;
+        order: 1;
+        padding: 0;
+    }
+
+    .box{
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        aspect-ratio: 492.81 / 382;
+        margin: 0;
+        padding: 0;
+    }
+}
